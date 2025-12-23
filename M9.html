@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ta đây mèo báo thù</title>
+    <link rel="stylesheet" href="movie.css">
+</head>
+
+<body>
+    <header class="header">
+        <a href="#" class="logo">New<span class="spin">Eridu</span></a>
+        <nav class="nav">
+            <a href="index.html">Phim</a>
+            <a href="Location.html">Rạp</a>
+            <a href="Sale.html">Khuyến mãi</a>
+            <a href="Cus.html">Thành viên</a>
+        </nav>
+    </header>
+    <div class="booking-wrapper">
+        <div class="movie-info">
+            <img src="pic/meme-la-gi-18.jpg" class="poster">
+            <div class="info">
+                <h2 id="movieTitle">Ta đây mèo báo thù</h2>
+                <p><b>Thể loại:</b> Khoa học viễn tưởng, hành động, hài hước, chuyển sinh </p>
+                <p><b>Thời lượng:</b> 97 phút</p>
+            </div>
+        </div>
+        <div class="select-box">
+            <label>Chọn rạp</label>
+            <div class="Locations">
+                <button type="button" onclick="selectCinema(this)">NewEridu Cộng Hòa</button>
+                <button type="button" onclick="selectCinema(this)">NewEridu Gò vấp</button>
+                <button type="button" onclick="selectCinema(this)">NewEridu Bitexco</button>
+                <button type="button" onclick="selectCinema(this)">NewEridu Nguyễn Du</button>
+            </div>
+        </div>
+        <div class="date-box">
+            <label>Chọn ngày chiếu</label>
+            <div class="dates">
+                <button type="button" onclick="selectDate(this)">27/11</button>
+                <button type="button" onclick="selectDate(this)">28/11</button>
+                <button type="button" onclick="selectDate(this)">29/11</button>
+                <button type="button" onclick="selectDate(this)">30/11</button>
+                <button type="button" onclick="selectDate(this)">01/12</button>
+                <button type="button" onclick="selectDate(this)">02/12</button>
+                <button type="button" onclick="selectDate(this)">03/12</button>
+            </div>
+            <div class="time-box">
+                <label>Chọn suất chiếu</label>
+                <div class="times">
+                    <button type="button" onclick="selectTime(this)">08:30 AM</button>
+                    <button type="button" onclick="selectTime(this)">12:45 PM</button>
+                    <button type="button" onclick="selectTime(this)">16:30 PM</button>
+                    <button type="button" onclick="selectTime(this)">20:45 PM</button>
+                </div>
+            </div>
+            <div class="seat-box">
+                <label>Chọn ghế</label>
+
+                <div class="screen">MÀN HÌNH</div>
+
+                <div class="seats">
+                    <div class="row">
+                        <span>A</span>
+                        <button onclick="toggleSeat(this)">A1</button>
+                        <button onclick="toggleSeat(this)">A2</button>
+                        <button onclick="toggleSeat(this)">A3</button>
+                        <button onclick="toggleSeat(this)">A4</button>
+                        <button onclick="toggleSeat(this)">A5</button>
+                        <button onclick="toggleSeat(this)">A6</button>
+                        <button onclick="toggleSeat(this)">A7</button>
+                        <button onclick="toggleSeat(this)">A8</button>
+                        <button onclick="toggleSeat(this)">A9</button>
+                        <button onclick="toggleSeat(this)">A10</button>
+                        <button onclick="toggleSeat(this)">A11</button>
+                        <button onclick="toggleSeat(this)">A12</button>
+                        <button onclick="toggleSeat(this)">A13</button>
+                        <button onclick="toggleSeat(this)">A14</button>
+                        <button onclick="toggleSeat(this)">A15</button>
+                    </div>
+
+                    <div class="row">
+                        <span>B</span>
+                        <button onclick="toggleSeat(this)">B1</button>
+                        <button onclick="toggleSeat(this)">B2</button>
+                        <button onclick="toggleSeat(this)">B3</button>
+                        <button onclick="toggleSeat(this)">B4</button>
+                        <button onclick="toggleSeat(this)">B5</button>
+                        <button onclick="toggleSeat(this)">B6</button>
+                        <button onclick="toggleSeat(this)">B7</button>
+                        <button onclick="toggleSeat(this)">B8</button>
+                        <button onclick="toggleSeat(this)">B9</button>
+                        <button onclick="toggleSeat(this)">B10</button>
+                        <button onclick="toggleSeat(this)">B11</button>
+                        <button onclick="toggleSeat(this)">B12</button>
+                        <button onclick="toggleSeat(this)">B13</button>
+                        <button onclick="toggleSeat(this)">B14</button>
+                        <button onclick="toggleSeat(this)">B15</button>
+                    </div>
+                    <div class="row">
+                        <span>C</span>
+                        <button onclick="toggleSeat(this)">C1</button>
+                        <button onclick="toggleSeat(this)">C2</button>
+                        <button onclick="toggleSeat(this)">C3</button>
+                        <button onclick="toggleSeat(this)">C4</button>
+                        <button onclick="toggleSeat(this)">C5</button>
+                        <button onclick="toggleSeat(this)">C6</button>
+                        <button onclick="toggleSeat(this)">C7</button>
+                        <button onclick="toggleSeat(this)">C8</button>
+                        <button onclick="toggleSeat(this)">C9</button>
+                        <button onclick="toggleSeat(this)">C10</button>
+                        <button onclick="toggleSeat(this)">C11</button>
+                        <button onclick="toggleSeat(this)">C12</button>
+                        <button onclick="toggleSeat(this)">C13</button>
+                        <button onclick="toggleSeat(this)">C14</button>
+                        <button onclick="toggleSeat(this)">C15</button>
+                    </div>
+                    <div class="row">
+                        <span>D</span>
+                        <button onclick="toggleSeat(this)">D1</button>
+                        <button onclick="toggleSeat(this)">D2</button>
+                        <button onclick="toggleSeat(this)">D3</button>
+                        <button onclick="toggleSeat(this)">D4</button>
+                        <button onclick="toggleSeat(this)">D5</button>
+                        <button onclick="toggleSeat(this)">D6</button>
+                        <button onclick="toggleSeat(this)">D7</button>
+                        <button onclick="toggleSeat(this)">D8</button>
+                        <button onclick="toggleSeat(this)">D9</button>
+                        <button onclick="toggleSeat(this)">D10</button>
+                        <button onclick="toggleSeat(this)">D11</button>
+                        <button onclick="toggleSeat(this)">D12</button>
+                        <button onclick="toggleSeat(this)">D13</button>
+                        <button onclick="toggleSeat(this)">D14</button>
+                        <button onclick="toggleSeat(this)">D15</button>
+                    </div>
+                </div>
+                <div class="price-box">
+                    <p>Ghế đã chọn: <span id="seatList">Chưa chọn</span></p>
+                    <p><b>Tổng tiền:</b> <span id="totalPrice">0</span> VNĐ</p>
+                </div>
+                <button class="book-btn" onclick="bookTicket()">🎟 ĐẶT VÉ</button>
+                <div id="success" class="success hidden">
+                    <h3>🎉 Đặt vé thành công!</h3>
+                    <p><b>Phim:</b> <span id="iMovie"></span></p>
+                    <p><b>Rạp:</b> <span id="iCinema"></span></p>
+                    <p><b>Ngày:</b> <span id="iDate"></span></p>
+                    <p><b>Ghế:</b> <span id="iSeats"></span></p>
+                    <p><b>Tổng tiền:</b> <span id="iTotal"></span></p>
+                    <p><b>Giờ:</b> <span id="iTime"></span></p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer class="footer">© 2025 Movie X
+        <br> CÔNG TY MOVIE X VIỆT NAM
+        <br> Chứng nhận doanh nghiệp
+        <br> Liên hệ: xxx
+    </footer>
+    <script src="movie.js"></script>
+</body>
+
+</html>

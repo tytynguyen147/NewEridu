@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thành viên</title>
+    <link rel="stylesheet" href="Cus.css">
+</head>
+
+<body>
+    <header class="header">
+        <a href="#" class="logo">New<span class="spin">Eridu</span></a>
+        <nav class="nav">
+            <a href="index.html">Phim</a>
+            <a href="Location.html">Rạp</a>
+            <a href="Sale.html">Khuyến mãi</a>
+            <a href="Cus.html">Thành viên</a>
+        </nav>
+    </header>
+    <div class="auth-box">
+
+        <div class="auth-tabs">
+            <div class="auth-tab active" onclick="showLogin()">ĐĂNG NHẬP</div>
+            <div class="auth-tab" onclick="showRegister()">ĐĂNG KÝ</div>
+        </div>
+        <form id="loginForm" class="auth-form">
+            <label>Email hoặc SĐT</label>
+            <input type="text" id="loginUser" required>
+
+            <label>Mật khẩu</label>
+            <input type="password" id="loginPass" required>
+
+            <button type="submit">Đăng nhập</button>
+        </form>
+        <form id="registerForm" class="auth-form hidden">
+            <label>Email</label>
+            <input type="email" id="regEmail" required>
+
+            <label>Số điện thoại</label>
+            <input type="text" id="regPhone" required>
+
+            <label>Mật khẩu</label>
+            <input type="password" id="regPass" required>
+
+            <label>Nhập lại mật khẩu</label>
+            <input type="password" id="regConfirm" required>
+
+            <button type="submit">Đăng ký</button>
+        </form>
+    </div>
+    <script src="cus.js"></script>
+</body>
+
+</html>

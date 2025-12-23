@@ -1,0 +1,253 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    list-style: none;
+    max-width: 100%;
+    text-decoration: none;
+}
+
+body {
+    background: wheat;
+    color: #000000;
+    opacity: 1;
+    transition: opacity 0.8s ease;
+}
+
+.header {
+    background: #000;
+    color: #fff;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex: 2;
+    flex-direction: column;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #fa5e5e;
+}
+
+.nav a {
+    padding: 5px 15px;
+    margin-left: 25px;
+    text-decoration: none;
+    color: whitesmoke;
+    font-size: 15px;
+    background-color: #fa5e5e;
+    border-radius: 15px;
+}
+
+.nav a:hover {
+    background-color: #4f7eff;
+    color: #dc7474;
+    text-decoration: underline;
+}
+
+.footer {
+    background: #222;
+    color: whitesmoke;
+    text-align: center;
+    padding: 1px;
+    width: 100%;
+}
+
+.spin {
+    display: inline-block;
+    font-size: 26px;
+    color: whitesmoke;
+}
+
+.booking-wrapper {
+    max-width: 900px;
+    margin: 30px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.movie-info {
+    display: flex;
+    gap: 20px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 20px;
+}
+
+.poster {
+    width: 260px;
+    border-radius: 10px;
+}
+
+.info h2 {
+    color: #e60000;
+}
+
+.select-box {
+    font-weight: bold;
+}
+
+.Locations {
+    margin-top: 10px;
+}
+
+.Locations button {
+    padding: 10px 15px;
+    margin: 10px;
+    border: 1px solid #000;
+    background: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.Locations button.active {
+    background: #e60000;
+    color: white;
+}
+
+.Locations button:hover {
+    background: #e60000;
+    color: white;
+}
+
+.time-box {
+    font-weight: bold;
+}
+
+.times {
+    margin-top: 10px;
+}
+
+.times button {
+    padding: 10px 15px;
+    margin: 10px;
+    border: 1px solid #000;
+    background: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.times button.active {
+    background: #e60000;
+    color: white;
+}
+
+.times button:hover {
+    background: #e60000;
+    color: white;
+}
+
+.book-btn {
+    margin-top: 25px;
+    width: 100%;
+    padding: 14px;
+    background: #e60000;
+    color: white;
+    font-size: 18px;
+    border: none;
+    cursor: pointer;
+}
+
+.success {
+    margin-top: 25px;
+    background: #e8ffe8;
+    padding: 20px;
+    border: 1px solid #22aa22;
+}
+
+.hidden {
+    display: none;
+}
+
+.book-btn {
+    margin-top: 25px;
+    width: 100%;
+    padding: 14px;
+    background: #e60000;
+    color: white;
+    font-size: 18px;
+    border: none;
+    cursor: pointer;
+}
+
+.date-box {
+    font-weight: bold;
+}
+
+.dates {
+    margin-top: 10px;
+}
+
+.dates button {
+    padding: 10px 15px;
+    margin: 10px;
+    border: 1px solid #000;
+    background: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.dates button.active {
+    background: #e60000;
+    color: white;
+}
+
+.dates button:hover {
+    background: #e60000;
+    color: white;
+}
+
+.seat-box {
+    margin-top: 25px;
+}
+
+.screen {
+    text-align: center;
+    background: #ccc;
+    padding: 8px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 10px;
+}
+
+.row button {
+    width: 45px;
+    height: 40px;
+    margin: 5px;
+    border: 1px solid #000;
+    background: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.seats button.selected {
+    background: #22c55e;
+    color: white;
+}
+
+.seats button.booked {
+    background: #999;
+    cursor: not-allowed;
+}
+
+.price-box {
+    margin-top: 20px;
+    padding: 15px;
+    background: #f8f8f8;
+    border: 1px dashed #ccc;
+    font-size: 16px;
+}
+
+.price-box span {
+    color: #e60000;
+    font-weight: bold;
+}
